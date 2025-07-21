@@ -1,0 +1,25 @@
+{
+  "data": [
+    {
+      "title": "Notícia Falsa 1: O Futuro da Inteligência Artificial",
+      "link": "http://example.com/noticia1",
+      "pubDate": "Mon, 21 Jul 2025 12:00:00 GMT",
+      "creator": "Redação Tech",
+      "summary": "Uma análise profunda sobre como a IA está moldando o futuro do trabalho e da sociedade. Especialistas discutem os avanços e os desafios éticos."
+    },
+    {
+      "title": "Notícia Falsa 2: Lançado novo framework JavaScript",
+      "link": "http://example.com/noticia2",
+      "pubDate": "Mon, 21 Jul 2025 11:30:00 GMT",
+      "creator": "Dev Community",
+      "summary": "O framework 'Velocity.js' promete ser 50% mais rápido que seus concorrentes. A comunidade de desenvolvedores está em polvorosa com a novidade."
+    },
+    {
+      "title": "Notícia Falsa 3: Como a computação em nuvem revolucionou as startups",
+      "link": "http://example.com/noticia3",
+      "pubDate": "Mon, 21 Jul 2025 10:00:00 GMT",
+      "creator": "Empreendedor Digital",
+      "summary": "De altos custos com servidores a escalabilidade infinita com um clique. Veja como a AWS, Google Cloud e Azure mudaram o jogo para novas empresas."
+    }
+  ]
+}
