@@ -1,7 +1,10 @@
+require('dotenv').config();
+
 const express = require('express');
-const path = require('path');
+const cors = require('cors');
 const rssController = require('./src/api/controllers/rss.controller');
-const port = 3000;
+const path = require('path');
+
 const app = express();
 
 // Middlewares
