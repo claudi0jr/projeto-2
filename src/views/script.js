@@ -1,13 +1,11 @@
 document.addEventListener("DOMContentLoaded", () => {
   const fetchButton = document.getElementById("fetchButton");
   const loadButton = document.getElementById("loadButton");
-  // Pega a referência do novo contêiner de cards
   const feedContainer = document.getElementById("feed-container");
 
   fetchButton.addEventListener("click", () => {
     feedContainer.innerHTML =
       '<p class="initial-message">Buscando e salvando... Por favor, aguarde.</p>';
-    // Lógica para chamar o POST /api/fetch (pode manter como está ou adaptar)
     fetch("/api/fetch", { method: "POST" })
       .then((response) => response.json())
       .then((result) => {
@@ -23,8 +21,8 @@ document.addEventListener("DOMContentLoaded", () => {
       '<p class="initial-message">Carregando notícias...</p>';
     try {
       // Pode usar a URL do seu mock server ou a API real
-      const response = await fetch("http://localhost:8080/data");
-      //   const response = await fetch("/api/data");
+      // const response = await fetch("http://localhost:8080/data");
+      const response = await fetch("/api/data");
 
       const result = await response.json();
 
