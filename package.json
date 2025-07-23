@@ -2,7 +2,7 @@
   "name": "sprints-2-3-junho",
   "version": "1.0.0",
   "description": "Avaliação das segunda e terceira sprints do Scholarship Compass UOL para formação em Inteligência Artificial para AWS.",
-  "main": "index.js",
+  "main": "app.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
