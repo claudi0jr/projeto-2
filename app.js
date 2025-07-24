@@ -21,7 +21,7 @@ app.get('/api/test', (req, res) => {
 });
 
 // Frontend
-app.get('*', (req, res) => {
+app.get('/', (req, res) => {
   res.sendFile(path.join(__dirname, 'src/views/index.html'));
 });
 
