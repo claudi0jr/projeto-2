@@ -1,64 +1,34 @@
-# Projeto 2 (Sprint 2 e 3)
+# Projeto API RSS em Node.js com Docker na AWS
 
-Avaliação das segunda e terceira sprints do Scholarship Compass UOL para formação em Inteligência Artificial para AWS.
+## 1. Descrição do Projeto
 
-***
+Este projeto implementa uma API em Node.js que extrai informações relevantes de um site público com feed RSS, salva os dados extraídos em arquivos JSON dentro de um bucket AWS S3, e disponibiliza uma página HTML simples para consulta do conteúdo salvo.
 
-## Execução (Código Fonte)
+A aplicação é empacotada em Docker e implantada na AWS, utilizando um serviço EC2 para execução do container.
 
-Faça uma API em JavaScript/NodeJS implementada em Docker na AWS para extrair informações relevantes de um site com conteúdo em formato RSS. Esta aplicação deve salvar os dados em arquivo JSON dentro de um bucket S3, e permitir a consulta do conteúdo salvo através de uma página html.
+## 2. Detalhes do Desenvolvimento
 
-**Especificações**:
+- Escolhemos o site **(https://diolinux.com.br/feed)** para extrair o feed RSS, garantindo que é diferente dos outros squads.
+- Utilizamos o pacote `rss-parser` para realizar o parsing do conteúdo RSS.
+- A API extrai título, link, descrição e data das notícias/artigos.
+- O conteúdo é salvo em JSON e enviado para um bucket S3 configurado na AWS.
+- Criamos um Dockerfile para containerizar a aplicação.
+- A aplicação roda dentro de um container Docker na AWS EC2.
+- Desenvolvemos uma página HTML simples que consome a API para mostrar as notícias ao usuário.
 
-1. Escolher um site de conteúdo público com RSS (como notícias, blogs, etc. e **deve ser diferente dos demais squads**);
-2. Desenvolver uma API para extrair parte o conteúdo RSS do site;
-3. Salvar o conteúdo extraído em arquivo JSON dentro de um bucket S3;
-4. Subir esta API utilizando Docker;
-5. Criar uma página html para fazer consultas à API construída em NodeJS (pode ser bem simples, o layout não será avaliado);
-6. Exemplo de RSS com NodeJS:
-    * [Create an RSS Reader in Node](https://sabe.io/tutorials/rss-reader-node)
+## 3. Dificuldades Conhecidas
 
-## Docker
+- Dificuldade com relação as limitações das credenciais temporárias da AWS
+- Configurar corretamente as permissões de acesso ao EC2.
+- Ajustes na configuração do Docker para rodar corretamente no ambiente AWS.
+- Gerenciar as variáveis de ambiente para o AWS SDK no container.
 
-Execução em Docker, dentro da AWS Cloud.
+## 4. Como Utilizar o Sistema
 
-* Subir o projeto NodeJS em Docker na cloud AWS.
-* O grupo pode ficar livre quanto à estratégia adotada para executar o Docker na AWS.
-* Exemplos de como executar:
-  * [Deploy Node js Application on AWS EC2 Server](https://youtu.be/VHzeoDK6L0c?feature=shared)
-  * [Docker na AWS: EC2 ou Elastic Beanstalk? O que é melhor?](https://youtu.be/TJSK9MRPZs4?si=FCm_lDQWIVEUAHlj)
+### Requisitos
 
-***
+- Conta AWS com bucket S3 configurado e credenciais válidas.
+- Docker instalado (para execução local opcional).
+- Node.js instalado (opcional para execução local).
 
-## O que será avaliado?
 
-* Uso do projeto em NodeJS;
-* Solução em Docker;
-* Projeto em produção na cloud AWS;
-* Seguir as atividades na ordem proposta;
-* Subir códigos no git ao longo do desenvolvimento;
-* Organização geral do código fonte:
-  * Estrutura de diretórios;
-  * Estrutura da lógica de negócio;
-  * Divisão de responsabilidades em arquivos/diretórios distintos;
-  * Otimização do código fonte (evitar duplicações de código);
-* Objetividade do README.md;
-* Modelo de organização da equipe para o desenvolvimento do projeto;
-* Página criada com acesso online.
-
-***
-
-## Entrega
-
-* **O trabalho será feito em squad**;
-* Criar uma branch no repositório com o formato squad-número (exemplo: squad-1);
-* Conferir se o site de interesse já não foi escolhido por outro squad;
-* Subir o trabalho na branch do squad com um README.md:
-  * Documentar detalhes sobre como a avaliação foi desenvolvida;
-  * Relatar dificuldades conhecidas;
-  * Descrever como utilizar o sistema;
-  * Fornecer a URL para acesso à página;
-* 🔨 Disponibilizar o código fonte desenvolvido (observar estruturas de diretórios);
-* Colocar o arquivo com a configuração nginx (se utilizado).
-* O prazo e o repositório de entrega estão descritos nas **Informações** iniciais do curso no AIR Learning.
-***
